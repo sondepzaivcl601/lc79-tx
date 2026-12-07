@@ -1,0 +1,12 @@
+{
+  "name": "lc79-tx-api",
+  "version": "1.0.0",
+  "description": "API LC79: phien moi nhat, 20 phien gan nhat, health",
+  "main": "lc79.js",
+  "scripts": {
+    "start": "node lc79.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
